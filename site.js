@@ -23,6 +23,8 @@
       cookieless_mode: 'always',
       person_profiles: 'never',
       autocapture: false,
+      capture_pageleave: false,
+      capture_dead_clicks: false,
       capture_heatmaps: false,
       capture_performance: false,
       capture_exceptions: false,
